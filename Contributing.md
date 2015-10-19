@@ -2,7 +2,7 @@
 You are welcome to contribute to this project. The Spark server is used in several commercial and open source projects. Therefore we have a high quality standard and we carefully review submissions. 
 
 When you want to contribute changes:
-- Check our roadmap first
+- Check our [roadmap](https://github.com/furore-fhir/spark/wiki/Roadmap) first
 - Contact us before start working on a major change.
 - Fork and send us a pull request
 
