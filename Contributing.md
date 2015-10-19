@@ -17,6 +17,13 @@ When you send us a pull request
 Because the Spark FHIR server code is used by us for commercial projects, substantial changes to the infrastructure are not often rejected. Although we appreciate suggestions.
 
 ### GIT branching strategy 
+Our strategy for git branching:
+- Current stable **/dstu2/master**
+- Current nightly build: **/dstu2/develop**
+- Feature branches: **/feature/**topic
+- bugfixes: **bugfix/**issue
+
+Based on:
 - [NVIE](http://nvie.com/posts/a-successful-git-branching-model/)
 - Or see: [Git workflow](https://www.atlassian.com/git/workflows#!workflow-gitflow)
--
+
