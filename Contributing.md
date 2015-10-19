@@ -14,7 +14,7 @@ When you send us a pull request
 - Accept that we might reject it because it conflicts with our strategy.
 
 ### Infrastructure
-Because the Spark FHIR server code is used by us for commercial projects, substantial changes to the infrastructure are not often rejected. Although we appreciate suggestions.
+Because the Spark FHIR server code is used by us for commercial projects, substantial changes to the infrastructure are often rejected. Although we appreciate suggestions.
 
 ### GIT branching strategy 
 Our strategy for git branching:
