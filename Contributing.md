@@ -18,9 +18,9 @@ Because the Spark FHIR server code is used by us for commercial projects, substa
 
 ### GIT branching strategy 
 Our strategy for git branching:
-- Current stable **/dstu2/master**
-- Current nightly build: **/dstu2/develop**
-- Feature branches: **/feature/**topic
+- Current stable **dstu2/master**
+- Current nightly build: **dstu2/develop**
+- Feature branches: **feature**/topic
 - bugfixes: **bugfix/**issue
 
 Based on:
