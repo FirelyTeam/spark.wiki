@@ -13,8 +13,7 @@ When you send us a pull request
 - The pull request should cover only one change
 - Accept that we might reject it because it conflicts with our strategy.
 
-### Infrastructure
-Because the Spark FHIR server code is used by us for commercial projects, substantial changes to the infrastructure are often rejected. Although we appreciate suggestions.
+We do appreciate suggestions, but the Spark FHIR server code is used by us for commercial projects, so we will most probably reject substantial changes unless you coordinate them with us first. 
 
 ### GIT branching strategy 
 Our strategy for git branching:
