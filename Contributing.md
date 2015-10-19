@@ -15,3 +15,8 @@ When you send us a pull request
 
 ## Infrastructure
 Because the Spark FHIR server code is used by us for commercial projects, substantial changes to the infrastructure are not often rejected. Although we appreciate suggestions.
+
+### GIT branching strategy 
+- [NVIE](http://nvie.com/posts/a-successful-git-branching-model/)
+- Or see: [Git workflow](https://www.atlassian.com/git/workflows#!workflow-gitflow)
+-
