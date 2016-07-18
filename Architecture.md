@@ -17,5 +17,26 @@ Spark Engine provides:
 * IFhirIndex: Process resources to index entries, search resources using the index.
 * IIndexStore: Save and delete index entries.
 * ISnapShotStore: Save and retrieve snapshots of search results for paging.
+* IHistoryStore: Get previous versions of a resource, a resource type or the whole system.
 * IGenerator: Generate ID's for new resources and new versions of resources.
-2. 
+2. Services for handling generic FHIR functionality
+* SearchService: Combine IFhirIndex and ISnapShotStore to paging results.
+* ElementIndexer: Translate FHIR DataTypes to parts of an Index entry.
+* ConformanceService: Provide the conformance statement of Spark.
+3. ASP.NET Filters for handling cross cutting FHIR concerns:
+* Translating Exceptions to FHIR Response Messages (an http error or OperationOutcome)
+* (De)compression of request and response data.
+4. ASP.NET Formatters for several wire formats:
+* JSON
+* XML
+* Binary
+* HTML
+5. All kinds of model and helper classes to assist in the functions above.
+
+# Spark Mongo
+
+The MongoDB implementation of Spark stores the resources, the index, the snapshots and the generated ID's in MongoDB, with one collection for each. Previous versions of resources are also in the Resources collection. The Index collection contains only the current version of every resource.
+
+MongoSearcher implements the actual searching mechanism on the MongoDB index, using the generic ResourceVisitor and Criterium classes in Spark Engine.
+
+You can configure where you host MongoDB in the MONGOLAB_URI setting in web.config of the Spark project. Be aware that MongoDB is heavily used (especially on searches), so it should be on an endpoint with very little latency.
