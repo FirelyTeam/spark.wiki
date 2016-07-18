@@ -13,24 +13,24 @@ Spark uses the .NET FHIR API to parse and serialize resources, and as a source o
 Spark Engine provides:
 
 1. Interfaces for the various functions that must be implemented by the storage layer: 
-* IFhirStore: Add and retrieve resources.
-* IFhirIndex: Process resources to index entries, search resources using the index.
-* IIndexStore: Save and delete index entries.
-* ISnapShotStore: Save and retrieve snapshots of search results for paging.
-* IHistoryStore: Get previous versions of a resource, a resource type or the whole system.
-* IGenerator: Generate ID's for new resources and new versions of resources.
+    * IFhirStore: Add and retrieve resources.
+    * IFhirIndex: Process resources to index entries, search resources using the index.
+    * IIndexStore: Save and delete index entries.
+    * ISnapShotStore: Save and retrieve snapshots of search results for paging.
+    * IHistoryStore: Get previous versions of a resource, a resource type or the whole system.
+    * IGenerator: Generate ID's for new resources and new versions of resources.
 2. Services for handling generic FHIR functionality
-* SearchService: Combine IFhirIndex and ISnapShotStore to paging results.
-* ElementIndexer: Translate FHIR DataTypes to parts of an Index entry.
-* ConformanceService: Provide the conformance statement of Spark.
+    * SearchService: Combine IFhirIndex and ISnapShotStore to paging results.
+    * ElementIndexer: Translate FHIR DataTypes to parts of an Index entry.
+    * ConformanceService: Provide the conformance statement of Spark.
 3. ASP.NET Filters for handling cross cutting FHIR concerns:
-* Translating Exceptions to FHIR Response Messages (an http error or OperationOutcome)
-* (De)compression of request and response data.
+    * Translating Exceptions to FHIR Response Messages (an http error or OperationOutcome)
+    * (De)compression of request and response data.
 4. ASP.NET Formatters for several wire formats:
-* JSON
-* XML
-* Binary
-* HTML
+    * JSON
+    * XML
+    * Binary
+    * HTML
 5. All kinds of model and helper classes to assist in the functions above.
 
 # Spark Mongo
