@@ -33,6 +33,8 @@ Spark Engine provides:
     * HTML
 5. All kinds of model and helper classes to assist in the functions above.
 
+This all accumulates in (I)FhirService, that presents all the FHIR functions.
+
 # Spark Mongo
 
 The MongoDB implementation of Spark stores the resources, the index, the snapshots and the generated ID's in MongoDB, with one collection for each. Previous versions of resources are also in the Resources collection. The Index collection contains only the current version of every resource.
