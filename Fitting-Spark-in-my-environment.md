@@ -1,4 +1,4 @@
-There are essentially two main ways in which you can fit Spark in your own environment. One is using Spark as-is, the other requires you to modify the storage layer.
+There are essentially two ways in which you can fit Spark in your own environment. One is using Spark as-is, the other requires you to modify the storage layer.
 
 ## Using Spark as-is
 
