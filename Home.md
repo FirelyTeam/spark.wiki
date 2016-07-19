@@ -8,7 +8,7 @@ You can try a running instance of Spark on [[http://spark.furore.com]]. Retrieve
 
 If you want to know about how Spark is structured, read about the [[Architecture]]. It makes it easier to understand everything else.
 
-You want to use Spark in your own environment? Please read [[Fitting Spark in my environment]].
+You want to use Spark in your own environment? [[Fitting Spark in my environment]] explains possible ways of using Spark. To deploy it right away on a machine of your own, follow the [[Deployment instructions|Deploy Spark]].
 
 Spark is open source and your [[contribution|Contributing]] is welcome.
 
