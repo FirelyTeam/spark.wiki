@@ -6,10 +6,10 @@ In this mode, Spark handles everything FHIR for you, but it requires it's own st
 
 * Define how the data in your own system(s) maps to FHIR resources. This is the logical mapping. 
 * Create a piece of software that:
-** performs this logical mapping on actual data
-** uploads the result of it to Spark (with a FHIR Create operation on the POST [base]/fhir/<resourcetype> endpoint)
+    * performs this logical mapping on actual data
+    * uploads the result of it to Spark (with a FHIR Create operation on the POST [base]/fhir/<resourcetype> endpoint)
 The FhirClient from the Hl7.Fhir API is very useful to program this.
-* If you need periodic updates from your system to Spark, run the software from the previous step periodically by any means you see fit. It is advised that only updates since the previous run can be recognized in your data, and you feed them into Spark instead of reloading all the data periodically.
+* If you need periodic updates from your system to Spark, run the software from the previous step periodically by any means you see fit. It is advised that only updates since the previous run can be recognized in your data, and you feed them into Spark instead of reloading all the data every time.
 
 ## Using Spark directly against your own datastore
 
