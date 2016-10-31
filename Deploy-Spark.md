@@ -31,7 +31,7 @@ If you do not already have it installed, install ASP.NET 4.6 (version 4.5 is not
 1. Download it from [Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=48130).
 2. Install it by running the just downloaded NDP46-KB3045560-Web.exe.
 
-Install MongoDB
+## Install MongoDB
 
 Spark uses MongoDB for storage. Install it as a service. These instructions are based on the [MongoDB documentation](https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-windows/).
 
