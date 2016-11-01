@@ -54,7 +54,7 @@ By default it will be installed in C:\Program Files\MongoDB\Server
 
 5. Run the command below in a Command Window, as Administrator. It will register MongoDB as a Windows Service.
 
-    c:\Program Files\MongoDB\Server\3.2\bin>mongod.exe --config "C:\Spark\MongoDB\Config\SparkMongoDB.cfg" --installLocal Firewall
+    c:\Program Files\MongoDB\Server\3.2\bin>mongod.exe --config "C:\Spark\MongoDB\Config\SparkMongoDB.cfg" --install
 
 # Opening Ports
 
