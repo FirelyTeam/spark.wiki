@@ -46,15 +46,19 @@ By default it will be installed in C:\Program Files\MongoDB\Server
 
 4. Create a configuration file for MongoDb in the Config directory, name it SparkMongoDB.cfg and add the following to it (adjust to your previously created directories). Please note the indentation: it is relevant (MongoDB uses YAML for this configuration file).
 
+```yaml
     systemLog:
         destination: file
         path: c:\Spark\MongoDB\Log\mongod.log
     storage:
         dbPath: c:\Spark\MongoDB\Data
+```
 
 5. Run the command below in a Command Window, as Administrator. It will register MongoDB as a Windows Service.
 
+```dosbatch
     c:\Program Files\MongoDB\Server\3.2\bin>mongod.exe --config "C:\Spark\MongoDB\Config\SparkMongoDB.cfg" --install
+```
 
 # Opening Ports
 
@@ -125,7 +129,7 @@ Please take precautions when you do this (refer to MongoDB documentation for fur
 
 Open a browser on the server and try http://localhost/spark
 
-If that works, try the same from your own machine, with http://<ip-adress-of-spark-machine>/spark
+If that works, try the same from your own machine, with http://\<ip-adress-of-spark-machine\>/spark
 
 # FAQ
 
