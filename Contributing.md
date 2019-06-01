@@ -18,7 +18,7 @@ We do appreciate suggestions, but the Spark FHIR server code is used by us for c
 ### GIT branching strategy 
 Our strategy for git branching:
 - R4:
-    - Current stable: -
+    - Current stable: **r4/master**
     - Current nightly build: **r4/develop**
 - STU3:
     - Current stable: **stu3/master**
