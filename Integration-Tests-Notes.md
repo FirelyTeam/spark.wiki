@@ -108,9 +108,13 @@ https://github.com/FirelyTeam/spark/issues/304
 Reason: server currently doesn't support GET Batch interaction 
 Solution: implement GET interactions?
 
+https://github.com/FirelyTeam/spark/issues/305
+
 3. `XFER10` (Invalid Batch with Interdependencies)
 
 Reason: server doesn't perform resource interdependence check.
+
+https://github.com/FirelyTeam/spark/issues/306
 
 ### Search001
 
