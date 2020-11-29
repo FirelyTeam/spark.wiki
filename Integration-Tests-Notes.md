@@ -13,6 +13,10 @@ ERROR: 1
 
 TBD
 
+#### R4
+
+TBD
+
 ## Fixes
 
 ### Add support of _count, _sort and other special params passed via query in _search
