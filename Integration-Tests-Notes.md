@@ -1,11 +1,17 @@
 ## Results
 
+#### DSTU2
+
 ```
 PASS: 2096
 FAIL: 11
 SKIP: 345
 ERROR: 1
 ```
+
+#### STU3
+
+TBD
 
 ## Fixes
 
@@ -90,6 +96,8 @@ Changed to exact match (always).
 
 Reason: server doesn't return entry id if updating something with bundle PUT interaction but without any changes.
 Solution: return entry id?
+
+https://github.com/FirelyTeam/spark/issues/304
 
 2. `XFER4` (Transaction Processing Order of Operations), `XFER11` (Create Patient Record and then Batch create and search Observations)
 
