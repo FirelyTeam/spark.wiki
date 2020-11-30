@@ -143,6 +143,8 @@ Reason: may be related to 2.?
 Reason: passing malformed parameter produces 400 result.
 Solution: fix it so it returns 200 + some operation outcome, like warning, as it's done in https://vonk.fire.ly/
 
+https://github.com/FirelyTeam/spark/issues/309
+
 ## TODO
 
 1. Implement validation, enable tests `X060`, `X065` and `X067`
