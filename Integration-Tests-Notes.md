@@ -3,10 +3,10 @@
 #### DSTU2
 
 ```
-PASS: 2096
-FAIL: 11
-SKIP: 345
-ERROR: 1
+PASS: 2095
+FAIL: 0
+SKIP: 358
+ERROR: 0
 ```
 
 #### STU3
