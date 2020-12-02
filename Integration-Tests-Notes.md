@@ -11,7 +11,12 @@ ERROR: 1
 
 #### STU3
 
-TBD
+```
+PASS: 2095
+FAIL: 0
+SKIP: 358
+ERROR: 0
+```
 
 #### R4
 
