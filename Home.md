@@ -1,10 +1,8 @@
 Welcome to the Spark wiki!
 
-Spark is the C# reference implementation of the [[FHIR specification|http://hl7.org/fhir/]]. It supports all the resource types, all the search parameters and a lot of the more sophisticated interactions. To understand Spark and how you can use it, it is neccessary that you understand (at least the basics of) FHIR first.
+Spark is the C# reference implementation of the [[FHIR specification|http://hl7.org/fhir/]]. It supports all the resource types, all the search parameters and a lot of the more sophisticated interactions. To understand Spark and how you can use it, it is necessary that you understand (at least the basics of) FHIR first.
 
-The FHIR specification is still under development. Current (as of July 2016) version is DSTU2, and that is also the version Spark is built against. STU3 is expected to become final in January 2017, and support in Spark is foreseen for the next big version of Spark, see the [[Roadmap]].
-
-You can try a running instance of Spark on [[http://spark.kufu.no]]. Retrieve your first patient resource on [[http://spark.kufu.no/fhir/Patient/example]].
+You can try a running instance of Spark on [[https://spark.incendi.no]]. Retrieve your first patient resource on [[https://spark.incendi.no/fhir/Patient/example]].
 
 If you want to know about how Spark is structured, read about the [[Architecture]]. It makes it easier to understand everything else.
 
