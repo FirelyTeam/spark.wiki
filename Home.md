@@ -9,5 +9,3 @@ If you want to know about how Spark is structured, read about the [[Architecture
 You want to use Spark in your own environment? [[Fitting Spark in my environment]] explains possible ways of using Spark. To deploy it right away on a machine of your own, follow the [[Deployment instructions|Deploy Spark]].
 
 Spark is open source and your [[contribution|Contributing]] is welcome.
-
-Spark is always on the move. The [[Roadmap]] shows a glimpse of our plans.
