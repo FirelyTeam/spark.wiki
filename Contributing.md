@@ -13,10 +13,3 @@ When you send us a pull request
 - Accept that we might reject it because it conflicts with our strategy.
 
 We do appreciate suggestions, but the Spark FHIR server code is used by us for commercial projects, so we might reject breaking changes or substantial changes that do not align with our strategy unless you coordinate them with us first. 
-
-### Git branching strategy
-Our strategy for git branching:
-
-Branch from the **r4/master** branch which contains the R4 version, unless the feature or bug fix is considered for a specific version of FHIR then branch from the branch that corresponds with your FHIR **<fhir-version>/master**.
-
-See [GitHub flow](https://guides.github.com/introduction/flow/) for more information.
